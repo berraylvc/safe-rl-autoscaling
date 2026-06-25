@@ -1,0 +1,5 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/cart/checkout,RemoteDisconnected('Remote end closed connection without response'),1,2026-06-16T03:55:52Z,2026-06-16T03:55:52Z
+GET,/,RemoteDisconnected('Remote end closed connection without response'),4,2026-06-16T03:55:52Z,2026-06-16T03:55:52Z
+GET,/product/OLJCESPC7Z,RemoteDisconnected('Remote end closed connection without response'),1,2026-06-16T03:55:52Z,2026-06-16T03:55:52Z
+GET,/,"ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)",1,2026-06-16T03:55:52Z,2026-06-16T03:55:52Z

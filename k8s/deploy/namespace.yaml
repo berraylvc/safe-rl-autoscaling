@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: safe-rl-autoscaling
+  labels:
+    project: safe-rl-autoscaling
+    purpose: research
